@@ -30,8 +30,8 @@ Es eignet sich besonders für Sprachlern- oder Datenaufbereitungsprojekte, bei d
 * Vorverarbeitung der Phrasen (z. B. Kleinbuchstaben-Konvertierung) kann leicht ergänzt werden.
 
 ## Ausführen
-1. Stelle sicher, dass `words.txt` im gleichen Verzeichnis liegt.
-2. Starte das Skript:
+1. Stellen Sie sicher, dass `words.txt` im gleichen Verzeichnis liegt.
+2. Starten Sie das Skript:
 
    ```bash
    python sort_phrases.py
